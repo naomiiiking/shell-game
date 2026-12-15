@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7fb">
+  <meta name="description" content="Practice the terminal, build command recall, and track your progress.">
+  <title>Shell Quest · Terminal training</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236642d3'/%3E%3Cpath d='m8 10 6 6-6 6m10 0h6' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="topbar"><div class="top-inner">
+    <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"></span><span>Shell<span class="brand-accent">Quest</span></span></a>
+    <nav id="nav" aria-label="Main navigation"></nav>
+    <div id="header-stats" class="header-stats"></div>
+  </div></header>
+  <div id="progress-notice" class="progress-notice" hidden>
+    <span id="progress-notice-message" role="status"></span>
+    <button type="button" class="button secondary" id="retry-progress"></button>
+  </div>
+  <main id="app"><p role="status">Loading your progress…</p></main>
+  <footer class="site-footer"><span>Shell Quest</span><a href="#library">Command library</a><div class="progress-actions">
+    <button type="button" id="export-progress">Export progress</button>
+    <button type="button" id="import-progress" hidden>Import progress</button>
+    <input type="file" id="progress-file" accept=".json,application/json" hidden aria-label="Import progress file">
+    <span id="progress-status" role="status">Loading progress…</span>
+  </div></footer>
+</body>
+</html>
